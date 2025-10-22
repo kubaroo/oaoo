@@ -1,0 +1,14 @@
+
+> backend@1.0.0 dev
+> nodemon src/server.ts
+
+[33m[nodemon] 3.1.10[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: ts,json[39m
+[32m[nodemon] starting `ts-node src/server.ts`[39m
+[dotenv@17.2.2] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+🚀 Rotora Server running on port 3001
+📚 API Documentation: http://localhost:3001/api-docs
+🌐 Network access: http://192.168.11.9:3001/api-docs
+🗑️ 휴지통 자동 정리: 매일 자정

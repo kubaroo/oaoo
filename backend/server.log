@@ -1,0 +1,58 @@
+[dotenv@17.2.2] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+🚀 Rotora Server running on port 3001
+📚 API Documentation: http://localhost:3001/api-docs
+🌐 Network access: http://192.168.11.9:3001/api-docs
+🗑️ 휴지통 자동 정리: 매일 자정
+설정 조회 요청: cmg66zop10000o7bcoqhpgvf5
+설정 조회 결과: {
+  success: true,
+  settings: {
+    id: 'cmgi7i4p20001o78llfmnzygu',
+    userId: 'cmg66zop10000o7bcoqhpgvf5',
+    gridOrder: [ 'memo', 'calendar', 'household', 'empty' ],
+    theme: { text: '#333333', primary: '#2196F3', background: '#f5f5f5' },
+    typography: { fontSize: 16, fontFamily: 'system', fontWeight: 'normal' },
+    background: { type: 'color', value: '#f5f5f5', opacity: 1 },
+    itemColors: {
+      memo: '#2196F3',
+      empty: '#E0E0E0',
+      calendar: '#4CAF50',
+      household: '#FF9800'
+    },
+    itemTextColors: {
+      memo: '#333333',
+      empty: '#333333',
+      calendar: '#333333',
+      household: '#333333'
+    },
+    itemNames: {
+      goal: '目標',
+      memo: 'メモㄹㄹㅎ',
+      diary: '日記',
+      empty: '空き',
+      calendar: 'カレンダー',
+      household: '家計簿'
+    },
+    itemPositions: {
+      goal: [Object],
+      memo: [Object],
+      diary: [Object],
+      empty: [Object],
+      calendar: [Object],
+      household: [Object]
+    },
+    isDarkMode: true,
+    updatedAt: 2025-10-11T05:51:58.424Z
+  }
+}
+AI 분석 오류: GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent: [404 Not Found] models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Users/anex/Rotora/backend/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (/Users/anex/Rotora/backend/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Users/anex/Rotora/backend/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async AIService.analyzeGoal (/Users/anex/Rotora/backend/src/services/aiService.ts:54:22)
+    at async GoalController.analyzeGoal (/Users/anex/Rotora/backend/src/controllers/goalController.ts:156:24) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
